@@ -176,7 +176,7 @@ checksum = "sha256:97cde0e6f2bfc44422cdb37ea507ca06f257b8bd70852ee532d44684e4656
 url = "https://nodejs.org/dist/v24.24.0/node-v24.24.0-win-x64.zip"
 
 [[tools."npm:pnpm"]]
-version = "11.28.8"
+version = "12.30.1"
 backend = "npm:pnpm"
 
 [tools."npm:pnpm".options]
