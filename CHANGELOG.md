@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.1.2](https://github.com/beyenilmez/pz-admin/compare/v2.1.1...v2.1.2) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/zalando/go-keyring to v0.2.9 ([#58](https://github.com/beyenilmez/pz-admin/issues/58)) ([ef2f2cd](https://github.com/beyenilmez/pz-admin/commit/ef2f2cdac3554d831583093add6f9431a6510e7c))
+* **deps:** update wails to v3.1.0 ([#50](https://github.com/beyenilmez/pz-admin/issues/50)) ([49819c6](https://github.com/beyenilmez/pz-admin/commit/49819c6a30fb4949b96bf983713bd1659c706def))
+
 ## [2.1.1](https://github.com/beyenilmez/pz-admin/compare/v2.1.0...v2.1.1) (2026-10-30)
 
 
